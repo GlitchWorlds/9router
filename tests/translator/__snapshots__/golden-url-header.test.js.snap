@@ -1,6 +1,6 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`GOLDEN buildHeaders (default executor providers) > agnes → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > agnes â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -19,7 +19,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > agnes → headers (a
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > alicode → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > alicode â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -38,7 +38,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > alicode → headers 
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > alicode-intl → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > alicode-intl â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -57,7 +57,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > alicode-intl → hea
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > alims-intl → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > alims-intl â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -76,7 +76,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > alims-intl → heade
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > alitp-intl → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > alitp-intl â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -95,7 +95,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > alitp-intl → heade
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > anthropic → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > anthropic â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -120,7 +120,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > anthropic → header
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > api-airforce → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > api-airforce â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -145,7 +145,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > api-airforce → hea
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > assemblyai → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > assemblyai â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -164,7 +164,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > assemblyai → heade
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > atria → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > atria â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -183,7 +183,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > atria → headers (a
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > bai → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > bai â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -202,7 +202,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > bai → headers (api
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > baidu → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > baidu â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -221,7 +221,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > baidu → headers (a
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > bazaarlink → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > bazaarlink â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -240,7 +240,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > bazaarlink → heade
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > bedrock → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > bedrock â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": "THROW: Cannot read properties of undefined (reading 'header')",
   "nonStream": "THROW: Cannot read properties of undefined (reading 'header')",
@@ -248,7 +248,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > bedrock → headers 
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > bedrock-xai → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > bedrock-xai â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": "THROW: Cannot read properties of undefined (reading 'header')",
   "nonStream": "THROW: Cannot read properties of undefined (reading 'header')",
@@ -256,7 +256,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > bedrock-xai → head
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > blackbox → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > blackbox â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -275,7 +275,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > blackbox → headers
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > bluesminds → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > bluesminds â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -294,7 +294,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > bluesminds → heade
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > byteplus → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > byteplus â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -313,7 +313,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > byteplus → headers
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > cerebras → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > cerebras â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -332,7 +332,29 @@ exports[`GOLDEN buildHeaders (default executor providers) > cerebras → headers
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > chatgpt-web → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > chatgpt â†’ headers (apiKey / oauth) 1`] = `
+{
+  "apiKey": {
+    "Accept": "text/event-stream",
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+    "User-Agent": "9Router",
+  },
+  "nonStream": {
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+    "User-Agent": "9Router",
+  },
+  "oauth": {
+    "Accept": "text/event-stream",
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+    "User-Agent": "9Router",
+  },
+}
+`;
+
+exports[`GOLDEN buildHeaders (default executor providers) > chatgpt-web â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -351,7 +373,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > chatgpt-web → head
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > chutes → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > chutes â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -370,7 +392,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > chutes → headers (
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > claude → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > claude â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -428,7 +450,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > claude → headers (
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > cline → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > cline â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -474,7 +496,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > cline → headers (a
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > clinepass → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > clinepass â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -520,7 +542,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > clinepass → header
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > cloudflare-ai → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > cloudflare-ai â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -539,7 +561,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > cloudflare-ai → he
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > codebuddy-cn → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > codebuddy-cn â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -576,7 +598,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > codebuddy-cn → hea
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > codebuddy-intl → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > codebuddy-intl â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -613,7 +635,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > codebuddy-intl → h
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > cohere → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > cohere â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -632,7 +654,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > cohere → headers (
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > dahl → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > dahl â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -651,7 +673,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > dahl → headers (ap
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > deepgram → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > deepgram â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -670,7 +692,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > deepgram → headers
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > deepseek → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > deeprelay â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -689,7 +711,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > deepseek → headers
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > deepseek-web → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > deepseek â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -708,7 +730,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > deepseek-web → hea
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > featherless → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > deepseek-web â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -727,7 +749,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > featherless → head
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > fireworks → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > featherless â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -746,7 +768,26 @@ exports[`GOLDEN buildHeaders (default executor providers) > fireworks → header
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > gemini → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > fireworks â†’ headers (apiKey / oauth) 1`] = `
+{
+  "apiKey": {
+    "Accept": "text/event-stream",
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+  },
+  "nonStream": {
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+  },
+  "oauth": {
+    "Accept": "text/event-stream",
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+  },
+}
+`;
+
+exports[`GOLDEN buildHeaders (default executor providers) > gemini â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -765,7 +806,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > gemini → headers (
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > gemini-web → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > gemini-web â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -784,7 +825,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > gemini-web → heade
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > gitlab → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > gitlab â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -803,7 +844,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > gitlab → headers (
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > glm → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > glm â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -828,7 +869,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > glm → headers (api
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > glm-cn → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > glm-cn â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -847,7 +888,29 @@ exports[`GOLDEN buildHeaders (default executor providers) > glm-cn → headers (
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > grok-cli → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > google-ai-plan â†’ headers (apiKey / oauth) 1`] = `
+{
+  "apiKey": {
+    "Accept": "text/event-stream",
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+    "User-Agent": "opencode/2.5.1",
+  },
+  "nonStream": {
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+    "User-Agent": "opencode/2.5.1",
+  },
+  "oauth": {
+    "Accept": "text/event-stream",
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+    "User-Agent": "opencode/2.5.1",
+  },
+}
+`;
+
+exports[`GOLDEN buildHeaders (default executor providers) > grok-cli â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -875,7 +938,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > grok-cli → headers
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > groq → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > groq â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -894,7 +957,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > groq → headers (ap
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > hyperbolic → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > hyperbolic â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -913,7 +976,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > hyperbolic → heade
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > kilo-gateway → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > kilo-gateway â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -932,7 +995,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > kilo-gateway → hea
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > kilocode → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > kilocode â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -951,7 +1014,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > kilocode → headers
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > kimchi → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > kimchi â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -973,7 +1036,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > kimchi → headers (
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > kimi → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > kimi â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1013,7 +1076,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > kimi → headers (ap
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > llm7 → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > llm7 â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1032,32 +1095,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > llm7 → headers (ap
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > minimax → headers (apiKey / oauth) 1`] = `
-{
-  "apiKey": {
-    "Accept": "text/event-stream",
-    "Anthropic-Beta": "claude-code-20250219,interleaved-thinking-2025-05-14",
-    "Anthropic-Version": "2023-06-01",
-    "Content-Type": "application/json",
-    "x-api-key": "<CRED>",
-  },
-  "nonStream": {
-    "Anthropic-Beta": "claude-code-20250219,interleaved-thinking-2025-05-14",
-    "Anthropic-Version": "2023-06-01",
-    "Content-Type": "application/json",
-    "x-api-key": "<CRED>",
-  },
-  "oauth": {
-    "Accept": "text/event-stream",
-    "Anthropic-Beta": "claude-code-20250219,interleaved-thinking-2025-05-14",
-    "Anthropic-Version": "2023-06-01",
-    "Content-Type": "application/json",
-    "x-api-key": "<CRED>",
-  },
-}
-`;
-
-exports[`GOLDEN buildHeaders (default executor providers) > minimax-cn → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > minimax â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1082,7 +1120,32 @@ exports[`GOLDEN buildHeaders (default executor providers) > minimax-cn → heade
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > minimax-code → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > minimax-cn â†’ headers (apiKey / oauth) 1`] = `
+{
+  "apiKey": {
+    "Accept": "text/event-stream",
+    "Anthropic-Beta": "claude-code-20250219,interleaved-thinking-2025-05-14",
+    "Anthropic-Version": "2023-06-01",
+    "Content-Type": "application/json",
+    "x-api-key": "<CRED>",
+  },
+  "nonStream": {
+    "Anthropic-Beta": "claude-code-20250219,interleaved-thinking-2025-05-14",
+    "Anthropic-Version": "2023-06-01",
+    "Content-Type": "application/json",
+    "x-api-key": "<CRED>",
+  },
+  "oauth": {
+    "Accept": "text/event-stream",
+    "Anthropic-Beta": "claude-code-20250219,interleaved-thinking-2025-05-14",
+    "Anthropic-Version": "2023-06-01",
+    "Content-Type": "application/json",
+    "x-api-key": "<CRED>",
+  },
+}
+`;
+
+exports[`GOLDEN buildHeaders (default executor providers) > minimax-code â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1119,7 +1182,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > minimax-code → hea
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > minimax-code-global → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > minimax-code-global â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1156,7 +1219,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > minimax-code-global 
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > mistral → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > mistral â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1175,7 +1238,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > mistral → headers 
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > mmf → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > mmf â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1194,7 +1257,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > mmf → headers (api
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > morph → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > morph â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1213,7 +1276,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > morph → headers (a
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > muse → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > muse â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1233,7 +1296,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > muse → headers (ap
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > muse-web → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > muse-web â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1252,7 +1315,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > muse-web → headers
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > nanobanana → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > nanobanana â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1271,7 +1334,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > nanobanana → heade
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > nebius → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > nebius â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1290,7 +1353,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > nebius → headers (
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > nous → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > nous â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1309,7 +1372,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > nous → headers (ap
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > nvidia → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > nvidia â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1328,7 +1391,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > nvidia → headers (
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > ollama → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > ollama â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1347,7 +1410,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > ollama → headers (
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > openai → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > openai â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1366,7 +1429,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > openai → headers (
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > opencode-zen → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > opencode-zen â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1385,7 +1448,26 @@ exports[`GOLDEN buildHeaders (default executor providers) > opencode-zen → hea
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > openrouter → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > opendesign-go â†’ headers (apiKey / oauth) 1`] = `
+{
+  "apiKey": {
+    "Accept": "text/event-stream",
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+  },
+  "nonStream": {
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+  },
+  "oauth": {
+    "Accept": "text/event-stream",
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+  },
+}
+`;
+
+exports[`GOLDEN buildHeaders (default executor providers) > openrouter â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1410,7 +1492,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > openrouter → heade
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > perplexity → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > perplexity â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1429,7 +1511,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > perplexity → heade
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > perplexity-agent → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > perplexity-agent â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1448,7 +1530,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > perplexity-agent →
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > poolside → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > poolside â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1467,7 +1549,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > poolside → headers
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > qoder-cn → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > qoder-cn â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1486,7 +1568,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > qoder-cn → headers
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > runcrate → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > qwencloud â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1505,7 +1587,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > runcrate → headers
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > sambanova → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > runcrate â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1524,7 +1606,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > sambanova → header
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > sensenova → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > sambanova â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1543,7 +1625,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > sensenova → header
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > sensenova-intl → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > sensenova â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1562,7 +1644,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > sensenova-intl → h
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > siliconflow → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > sensenova-intl â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1581,7 +1663,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > siliconflow → head
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > synthetic → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > siliconflow â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1600,7 +1682,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > synthetic → header
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > tencent → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > synthetic â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1619,7 +1701,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > tencent → headers 
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > together → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > tencent â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1638,7 +1720,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > together → headers
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > tokenharbor → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > together â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1657,7 +1739,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > tokenharbor → head
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > tokenrouter → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > tokenharbor â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1676,7 +1758,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > tokenrouter → head
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > uc-web → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > tokenrouter â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1695,7 +1777,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > uc-web → headers (
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > venice → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > uc-web â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1714,7 +1796,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > venice → headers (
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > vercel-ai-gateway → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > venice â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1733,7 +1815,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > vercel-ai-gateway �
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > volcengine-ark → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > vercel-ai-gateway â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1752,7 +1834,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > volcengine-ark → h
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > xai → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > volcengine-ark â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1771,7 +1853,7 @@ exports[`GOLDEN buildHeaders (default executor providers) > xai → headers (api
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > xiaomi-mimo → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > xai â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1790,7 +1872,26 @@ exports[`GOLDEN buildHeaders (default executor providers) > xiaomi-mimo → head
 }
 `;
 
-exports[`GOLDEN buildHeaders (default executor providers) > zed → headers (apiKey / oauth) 1`] = `
+exports[`GOLDEN buildHeaders (default executor providers) > xiaomi-mimo â†’ headers (apiKey / oauth) 1`] = `
+{
+  "apiKey": {
+    "Accept": "text/event-stream",
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+  },
+  "nonStream": {
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+  },
+  "oauth": {
+    "Accept": "text/event-stream",
+    "Authorization": "Bearer <TOK>",
+    "Content-Type": "application/json",
+  },
+}
+`;
+
+exports[`GOLDEN buildHeaders (default executor providers) > zed â†’ headers (apiKey / oauth) 1`] = `
 {
   "apiKey": {
     "Accept": "text/event-stream",
@@ -1812,588 +1913,623 @@ exports[`GOLDEN buildHeaders (default executor providers) > zed → headers (api
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > agnes → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > agnes â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://apihub.agnes-ai.com/v1/chat/completions",
   "stream": "https://apihub.agnes-ai.com/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > alicode → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > alicode â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://coding.dashscope.aliyuncs.com/v1/chat/completions",
   "stream": "https://coding.dashscope.aliyuncs.com/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > alicode-intl → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > alicode-intl â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://coding-intl.dashscope.aliyuncs.com/v1/chat/completions",
   "stream": "https://coding-intl.dashscope.aliyuncs.com/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > alims-intl → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > alims-intl â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1/chat/completions",
   "stream": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > alitp-intl → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > alitp-intl â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
   "stream": "https://token-plan.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > anthropic → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > anthropic â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.anthropic.com/v1/messages",
   "stream": "https://api.anthropic.com/v1/messages",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > api-airforce → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > api-airforce â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.airforce/v1/chat/completions",
   "stream": "https://api.airforce/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > assemblyai → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > assemblyai â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.assemblyai.com/v1/audio/transcriptions",
   "stream": "https://api.assemblyai.com/v1/audio/transcriptions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > atria → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > atria â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.atria-asi.ai/v1/chat/completions",
   "stream": "https://api.atria-asi.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > bai → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > bai â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.b.ai/v1/chat/completions",
   "stream": "https://api.b.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > baidu → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > baidu â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://qianfan.baidubce.com/v2/chat/completions",
   "stream": "https://qianfan.baidubce.com/v2/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > bazaarlink → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > bazaarlink â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://bazaarlink.ai/api/v1/chat/completions",
   "stream": "https://bazaarlink.ai/api/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > bedrock → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > bedrock â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://bedrock-runtime.{region}.amazonaws.com",
   "stream": "https://bedrock-runtime.{region}.amazonaws.com",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > bedrock-xai → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > bedrock-xai â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://bedrock-runtime.{region}.amazonaws.com",
   "stream": "https://bedrock-runtime.{region}.amazonaws.com",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > blackbox → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > blackbox â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.blackbox.ai/v1/chat/completions",
   "stream": "https://api.blackbox.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > bluesminds → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > bluesminds â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.bluesminds.com/v1/chat/completions",
   "stream": "https://api.bluesminds.com/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > byteplus → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > byteplus â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://ark.ap-southeast.bytepluses.com/api/coding/v3/chat/completions",
   "stream": "https://ark.ap-southeast.bytepluses.com/api/coding/v3/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > cerebras → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > cerebras â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.cerebras.ai/v1/chat/completions",
   "stream": "https://api.cerebras.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > chatgpt-web → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > chatgpt â†’ url (stream + non-stream) 1`] = `
+{
+  "nonStream": "https://api.openai.com/v1/responses",
+  "stream": "https://api.openai.com/v1/responses",
+}
+`;
+
+exports[`GOLDEN buildUrl (default executor providers) > chatgpt-web â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://chatgpt.com",
   "stream": "https://chatgpt.com",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > chutes → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > chutes â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://llm.chutes.ai/v1/chat/completions",
   "stream": "https://llm.chutes.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > claude → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > claude â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.anthropic.com/v1/messages?beta=true",
   "stream": "https://api.anthropic.com/v1/messages?beta=true",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > cline → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > cline â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.cline.bot/api/v1/chat/completions",
   "stream": "https://api.cline.bot/api/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > clinepass → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > clinepass â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.cline.bot/api/v1/chat/completions",
   "stream": "https://api.cline.bot/api/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > cloudflare-ai → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > cloudflare-ai â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.cloudflare.com/client/v4/accounts/ACC123/ai/v1/chat/completions",
   "stream": "https://api.cloudflare.com/client/v4/accounts/ACC123/ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > codebuddy-cn → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > codebuddy-cn â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://copilot.tencent.com/v2/chat/completions",
   "stream": "https://copilot.tencent.com/v2/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > codebuddy-intl → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > codebuddy-intl â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://www.codebuddy.ai/v2/chat/completions",
   "stream": "https://www.codebuddy.ai/v2/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > cohere → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > cohere â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.cohere.ai/v1/chat/completions",
   "stream": "https://api.cohere.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > dahl → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > dahl â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://inference.dahl.global/v1/chat/completions",
   "stream": "https://inference.dahl.global/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > deepgram → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > deepgram â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.deepgram.com/v1/listen",
   "stream": "https://api.deepgram.com/v1/listen",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > deepseek → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > deeprelay â†’ url (stream + non-stream) 1`] = `
+{
+  "nonStream": "https://api.deeprelay.ai/v1/chat/completions",
+  "stream": "https://api.deeprelay.ai/v1/chat/completions",
+}
+`;
+
+exports[`GOLDEN buildUrl (default executor providers) > deepseek â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.deepseek.com/chat/completions",
   "stream": "https://api.deepseek.com/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > deepseek-web → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > deepseek-web â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://chat.deepseek.com/api/v0/chat/completion",
   "stream": "https://chat.deepseek.com/api/v0/chat/completion",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > featherless → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > featherless â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.featherless.ai/v1/chat/completions",
   "stream": "https://api.featherless.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > fireworks → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > fireworks â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.fireworks.ai/inference/v1/chat/completions",
   "stream": "https://api.fireworks.ai/inference/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > gemini → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > gemini â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://generativelanguage.googleapis.com/v1beta/models/test-model:generateContent",
   "stream": "https://generativelanguage.googleapis.com/v1beta/models/test-model:streamGenerateContent?alt=sse",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > gemini-web → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > gemini-web â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://gemini.google.com/app",
   "stream": "https://gemini.google.com/app",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > gitlab → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > gitlab â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://gitlab.com/api/v4/chat/completions",
   "stream": "https://gitlab.com/api/v4/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > glm → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > glm â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.z.ai/api/anthropic/v1/messages?beta=true",
   "stream": "https://api.z.ai/api/anthropic/v1/messages?beta=true",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > glm-cn → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > glm-cn â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://open.bigmodel.cn/api/coding/paas/v4/chat/completions",
   "stream": "https://open.bigmodel.cn/api/coding/paas/v4/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > grok-cli → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > google-ai-plan â†’ url (stream + non-stream) 1`] = `
+{
+  "nonStream": "https://generativelanguage.googleapis.com/v1beta/test-model:generateContent",
+  "stream": "https://generativelanguage.googleapis.com/v1beta/test-model:streamGenerateContent?alt=sse",
+}
+`;
+
+exports[`GOLDEN buildUrl (default executor providers) > grok-cli â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://cli-chat-proxy.grok.com/v1/responses",
   "stream": "https://cli-chat-proxy.grok.com/v1/responses",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > groq → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > groq â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.groq.com/openai/v1/chat/completions",
   "stream": "https://api.groq.com/openai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > hyperbolic → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > hyperbolic â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.hyperbolic.xyz/v1/chat/completions",
   "stream": "https://api.hyperbolic.xyz/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > kilo-gateway → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > kilo-gateway â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.kilo.ai/api/gateway/chat/completions",
   "stream": "https://api.kilo.ai/api/gateway/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > kilocode → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > kilocode â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.kilo.ai/api/openrouter/chat/completions",
   "stream": "https://api.kilo.ai/api/openrouter/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > kimchi → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > kimchi â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://llm.kimchi.dev/openai/v1/chat/completions",
   "stream": "https://llm.kimchi.dev/openai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > kimi → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > kimi â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.kimi.com/coding/v1/messages?beta=true",
   "stream": "https://api.kimi.com/coding/v1/messages?beta=true",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > llm7 → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > llm7 â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.llm7.io/v1/chat/completions",
   "stream": "https://api.llm7.io/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > minimax → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > minimax â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.minimax.io/anthropic/v1/messages?beta=true",
   "stream": "https://api.minimax.io/anthropic/v1/messages?beta=true",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > minimax-cn → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > minimax-cn â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.minimaxi.com/anthropic/v1/messages?beta=true",
   "stream": "https://api.minimaxi.com/anthropic/v1/messages?beta=true",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > minimax-code → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > minimax-code â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://agent.minimax.cn/mavis/api/v1/llm/v1/messages",
   "stream": "https://agent.minimax.cn/mavis/api/v1/llm/v1/messages",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > minimax-code-global → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > minimax-code-global â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://agent.minimax.io/mavis/api/v1/llm/v1/messages",
   "stream": "https://agent.minimax.io/mavis/api/v1/llm/v1/messages",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > mistral → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > mistral â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.mistral.ai/v1/chat/completions",
   "stream": "https://api.mistral.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > mmf → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > mmf â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.xiaomimimo.com/api/free-ai/openai/chat",
   "stream": "https://api.xiaomimimo.com/api/free-ai/openai/chat",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > morph → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > morph â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.morphllm.com/v1/chat/completions",
   "stream": "https://api.morphllm.com/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > muse → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > muse â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.meta.ai/v1/chat/completions",
   "stream": "https://api.meta.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > muse-web → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > muse-web â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://muse.ai",
   "stream": "https://muse.ai",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > nanobanana → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > nanobanana â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.nanobananaapi.ai/v1/chat/completions",
   "stream": "https://api.nanobananaapi.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > nebius → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > nebius â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.studio.nebius.ai/v1/chat/completions",
   "stream": "https://api.studio.nebius.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > nous → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > nous â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://inference-api.nousresearch.com/v1/chat/completions",
   "stream": "https://inference-api.nousresearch.com/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > nvidia → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > nvidia â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://integrate.api.nvidia.com/v1/chat/completions",
   "stream": "https://integrate.api.nvidia.com/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > ollama → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > ollama â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://ollama.com/api/chat",
   "stream": "https://ollama.com/api/chat",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > openai → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > openai â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.openai.com/v1/chat/completions",
   "stream": "https://api.openai.com/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > opencode-zen → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > opencode-zen â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://opencode.ai/zen/v1/chat/completions",
   "stream": "https://opencode.ai/zen/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > openrouter → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > opendesign-go â†’ url (stream + non-stream) 1`] = `
+{
+  "nonStream": "https://amr-link.open-design.ai/v1/chat/completions",
+  "stream": "https://amr-link.open-design.ai/v1/chat/completions",
+}
+`;
+
+exports[`GOLDEN buildUrl (default executor providers) > openrouter â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://openrouter.ai/api/v1/chat/completions",
   "stream": "https://openrouter.ai/api/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > perplexity → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > perplexity â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.perplexity.ai/chat/completions",
   "stream": "https://api.perplexity.ai/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > perplexity-agent → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > perplexity-agent â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.perplexity.ai/v1/responses",
   "stream": "https://api.perplexity.ai/v1/responses",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > poolside → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > poolside â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://inference.poolside.ai/v1/chat/completions",
   "stream": "https://inference.poolside.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > qoder-cn → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > qoder-cn â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://gateway.qoder.com.cn/algo/api/v2/service/pro/sse/agent_chat_generation",
   "stream": "https://gateway.qoder.com.cn/algo/api/v2/service/pro/sse/agent_chat_generation",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > runcrate → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > qwencloud â†’ url (stream + non-stream) 1`] = `
+{
+  "nonStream": "https://token-plan.maas.qwencloudapi.com/compatible-mode/v1/chat/completions",
+  "stream": "https://token-plan.maas.qwencloudapi.com/compatible-mode/v1/chat/completions",
+}
+`;
+
+exports[`GOLDEN buildUrl (default executor providers) > runcrate â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.runcrate.ai/v1/chat/completions",
   "stream": "https://api.runcrate.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > sambanova → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > sambanova â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.sambanova.ai/v1/chat/completions",
   "stream": "https://api.sambanova.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > sensenova → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > sensenova â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://token.sensenova.cn/v1/chat/completions",
   "stream": "https://token.sensenova.cn/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > sensenova-intl → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > sensenova-intl â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://token.sensenova.ai/v1/chat/completions",
   "stream": "https://token.sensenova.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > siliconflow → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > siliconflow â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.siliconflow.com/v1/chat/completions",
   "stream": "https://api.siliconflow.com/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > synthetic → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > synthetic â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.synthetic.new/openai/v1/chat/completions",
   "stream": "https://api.synthetic.new/openai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > tencent → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > tencent â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.hunyuan.cloud.tencent.com/v1/chat/completions",
   "stream": "https://api.hunyuan.cloud.tencent.com/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > together → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > together â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.together.xyz/v1/chat/completions",
   "stream": "https://api.together.xyz/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > tokenharbor → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > tokenharbor â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://tokenharbor.ai/v1/chat/completions",
   "stream": "https://tokenharbor.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > tokenrouter → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > tokenrouter â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.tokenrouter.com/v1/chat/completions",
   "stream": "https://api.tokenrouter.com/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > uc-web → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > uc-web â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://internal.chatuncensored.ai",
   "stream": "https://internal.chatuncensored.ai",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > venice → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > venice â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.venice.ai/api/v1/chat/completions",
   "stream": "https://api.venice.ai/api/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > vercel-ai-gateway → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > vercel-ai-gateway â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://ai-gateway.vercel.sh/v1/chat/completions",
   "stream": "https://ai-gateway.vercel.sh/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > volcengine-ark → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > volcengine-ark â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://ark.cn-beijing.volces.com/api/coding/v3/chat/completions",
   "stream": "https://ark.cn-beijing.volces.com/api/coding/v3/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > xai → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > xai â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.x.ai/v1/chat/completions",
   "stream": "https://api.x.ai/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > xiaomi-mimo → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > xiaomi-mimo â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://api.xiaomimimo.com/v1/chat/completions",
   "stream": "https://api.xiaomimimo.com/v1/chat/completions",
 }
 `;
 
-exports[`GOLDEN buildUrl (default executor providers) > zed → url (stream + non-stream) 1`] = `
+exports[`GOLDEN buildUrl (default executor providers) > zed â†’ url (stream + non-stream) 1`] = `
 {
   "nonStream": "https://cloud.zed.dev/completions",
   "stream": "https://cloud.zed.dev/completions",
